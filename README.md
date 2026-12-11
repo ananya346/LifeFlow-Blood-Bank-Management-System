@@ -1,92 +1,94 @@
 
-# ❤️ LifeFlow – Blood Bank Management System
+# LifeFlow – Blood Bank Management System
 
-LifeFlow is a web-based Blood Bank Management System developed using Python and Flask. It helps manage donor registrations, blood inventory, and blood requests through a simple and user-friendly interface.
+A web-based Blood Bank Management System developed using Python and Flask to manage blood donors, blood inventory, and blood requests efficiently.
 
 ## Features
 
-- Donor registration with input validation
-- Blood inventory management
-- Blood request submission
-- Admin login authentication
-- Admin dashboard
-- Search donors by blood group
-- Approve or reject blood requests
-- Update available blood stock
-- SQLite database integration
+- Donor Registration
+- Blood Inventory Management
+- Blood Request Submission
+- Admin Login and Dashboard
+- Search Donors by Blood Group
+- Approve or Reject Blood Requests
+- Update Blood Stock
+- SQLite Database Integration
 
 ## Technologies Used
 
 - Python
 - Flask
 - SQLite
-- HTML
-- CSS
+- HTML5
+- CSS3
 - Jinja2
 - python-dotenv
 
 ## Project Structure
 
 ```text
-Blood Bank Management System/
-│
+LifeFlow/
 ├── app.py
 ├── database.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── .env
-│
 ├── templates/
-│   ├── index.html
-│   ├── register.html
-│   ├── inventory.html
-│   ├── request.html
-│   ├── admin.html
-│   └── admin_login.html
-│
 └── static/
     └── style.css
 ```
 
 ## Installation and Setup
 
-1. Clone the repository.
+1. Clone the repository:
 
-2. Install dependencies:
+```bash
+git clone https://github.com/ananya346/LifeFlow-Blood-Bank-Management-System.git
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+2. Open the project folder:
 
-3. Create a `.env` file in the project folder and configure:
+```bash
+cd LifeFlow-Blood-Bank-Management-System
+```
 
-   ```text
-   SECRET_KEY=your_secret_key
-   ADMIN_USERNAME=your_admin_username
-   ADMIN_PASSWORD=your_admin_password
-   ```
+3. Install dependencies:
 
-4. Initialize the database:
+```bash
+pip install -r requirements.txt
+```
 
-   ```bash
-   python database.py
-   ```
+4. Create a `.env` file in the project root and configure:
 
-5. Start the application:
+```env
+SECRET_KEY=your_secret_key
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=your_admin_password
+```
 
-   ```bash
-   python app.py
-   ```
+5. Initialize the database:
 
-6. Open your browser and visit:
+```bash
+python database.py
+```
 
-   http://127.0.0.1:5000/
+6. Run the application:
 
-## Database
+```bash
+python app.py
+```
 
-The application uses SQLite to store donor information, blood inventory, and blood requests.
+7. Open your browser and visit:
+
+```text
+http://127.0.0.1:5000/
+```
 
 ## Purpose
 
-This project was developed as a learning project to practice Python web development, Flask routing, database operations, form handling, and authentication.
+This project was developed to demonstrate practical skills in Python, Flask, database management, backend development, and web application development.
+
+## Author
+
+Ananya Mewara
+
