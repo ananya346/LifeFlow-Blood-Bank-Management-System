@@ -1,0 +1,580 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffafa;
+    color: #333;
+}
+
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c62828;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c62828;
+}
+
+
+/* Hero Section */
+.hero {
+    min-height: 480px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #fff0f0, #ffe0e0);
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    color: #b71c1c;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #c62828;
+    color: white;
+}
+
+.primary:hover {
+    background: #8e0000;
+}
+
+.secondary {
+    border: 2px solid #c62828;
+    color: #c62828;
+}
+
+.secondary:hover {
+    background: #c62828;
+    color: white;
+}
+
+
+/* Hero Illustration */
+.hero-image {
+    background: white;
+    width: 300px;
+    min-height: 280px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(150, 0, 0, 0.12);
+}
+
+.blood-drop {
+    font-size: 85px;
+    margin-bottom: 15px;
+}
+
+.hero-image h2 {
+    color: #b71c1c;
+    margin-bottom: 10px;
+}
+
+.hero-image p {
+    color: #777;
+}
+
+
+/* Statistics Section */
+.stats {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.stats h2,
+.about h2 {
+    font-size: 32px;
+    color: #b71c1c;
+    margin-bottom: 35px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: white;
+    width: 250px;
+    padding: 35px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    border-bottom: 4px solid #c62828;
+}
+
+.stat-card h3 {
+    font-size: 38px;
+    color: #c62828;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    color: #666;
+}
+
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 60px 10%;
+    background: #fff0f0;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #555;
+}
+
+
+/* Footer */
+footer {
+    background: #8e0000;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
+
+/* Donor Registration Form */
+
+.form-container {
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h1 {
+    color: #b71c1c;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.form-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.form-container label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    outline: none;
+    border-color: #c62828;
+}
+
+.form-container button {
+    width: 100%;
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.success-message {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #c62828;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .form-container {
+        margin: 25px 15px;
+        padding: 25px;
+    }
+}
+
+/* Blood Inventory Page */
+
+.inventory-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.inventory-section h1 {
+    color: #b71c1c;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.inventory-section > p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.inventory-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.inventory-card {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    border-top: 5px solid #c62828;
+}
+
+.blood-type {
+    background: #ffebee;
+    color: #c62828;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.inventory-card h2 {
+    font-size: 32px;
+    color: #b71c1c;
+    margin-bottom: 8px;
+}
+
+.inventory-card p {
+    color: #777;
+}
+
+.total-stock {
+    margin: 40px auto;
+    padding: 25px;
+    background: #fff0f0;
+    border-radius: 12px;
+    color: #b71c1c;
+}
+
+@media (max-width: 768px) {
+    .inventory-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .inventory-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Admin Dashboard */
+
+.admin-section {
+    padding: 50px 8%;
+}
+
+.admin-section > h1 {
+    color: #b71c1c;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.admin-section > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.admin-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 4px solid #c62828;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.admin-card h3 {
+    color: #c62828;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.admin-card p {
+    color: #666;
+}
+
+.admin-panel {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+.admin-panel h2 {
+    color: #b71c1c;
+    margin-bottom: 20px;
+}
+
+.admin-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-panel th,
+.admin-panel td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.admin-panel th {
+    background: #fff0f0;
+    color: #b71c1c;
+}
+
+.admin-panel tr:hover {
+    background: #fffafa;
+}
+
+@media (max-width: 768px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-section {
+        padding: 35px 5%;
+    }
+}
+/* Admin Login Page */
+
+.login-section {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-container {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.login-container h1 {
+    color: #b71c1c;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-container label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background: #c62828;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #b71c1c;
+}
+
+.form-message {
+    background: #fff0f0;
+    color: #b71c1c;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+/* Donor Search Form */
+.search-form {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.search-form select {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    min-width: 180px;
+    background: white;
+}
+
+.search-form button {
+    padding: 12px 20px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.search-form button:hover {
+    background: #c1121f;
+}

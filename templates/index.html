@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LifeFlow - Blood Bank Management</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">❤️ LifeFlow</div>
+        <div class="nav-links">
+           <a href="/">Home</a>
+           <a href="#about">About</a>
+           <a href="#statistics">Statistics</a>
+           <a href="/inventory">Blood Inventory</a>
+           <a href="/request">Request Blood</a>
+           <a href="/register">Become a Donor</a>
+           <a href="/admin/login">Admin Login</a>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Donate Blood,<br>Save Lives.</h1>
+
+            <p>
+                Every drop counts. Join our mission to connect
+                blood donors with people who need help.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/register" class="btn primary">
+                    Become a Donor
+                </a>
+
+                <a href="/request" class="btn secondary">
+                    Request Blood
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="blood-drop">🩸</div>
+            <h2>Be Someone's Hero</h2>
+            <p>Your donation can save a life.</p>
+        </div>
+
+    </section>
+
+
+    <!-- Statistics Section -->
+    <section class="stats" id="stats">
+
+        <h2>Our Impact</h2>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3>{{ donors }}</h3>
+                <p>Registered Donors</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>{{ inventory }}</h3>
+                <p>Available Blood Units</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>{{ requests }}</h3>
+                <p>Total Blood Requests</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>Why Choose LifeFlow?</h2>
+
+        <p>
+            LifeFlow helps manage blood donors, monitor blood
+            inventory and organize blood requests through
+            one simple platform.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 LifeFlow Blood Bank Management System</p>
+        <p>Every Drop Matters ❤️</p>
+    </footer>
+
+</body>
+</html>

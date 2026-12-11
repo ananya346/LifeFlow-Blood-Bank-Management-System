@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login - LifeFlow</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">❤️ LifeFlow</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+        </div>
+    </nav>
+
+    <section class="login-section">
+
+        <div class="login-container">
+
+            <h1>Admin Login</h1>
+
+            <p>Sign in to manage the blood bank.</p>
+
+            {% if message %}
+                <div class="form-message">
+                    {{ message }}
+                </div>
+            {% endif %}
+
+            <form method="POST" action="/admin/login">
+
+                <label>Username</label>
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter admin username"
+                    required
+                >
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter admin password"
+                    required
+                >
+
+                <button type="submit">Login</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

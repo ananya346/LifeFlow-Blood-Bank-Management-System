@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blood Inventory - LifeFlow</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">❤️ LifeFlow</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/register">Become a Donor</a>
+        </div>
+    </nav>
+
+    <section class="inventory-section">
+
+        <h1>Blood Inventory</h1>
+
+        <p>Check the available blood units in our blood bank.</p>
+
+        <div class="inventory-container">
+
+            {% for item in inventory %}
+
+            <div class="inventory-card">
+
+                <div class="blood-type">
+                    {{ item.blood_group }}
+                </div>
+
+                <h2>{{ item.units }}</h2>
+
+                <p>Units Available</p>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        <div class="total-stock">
+            <h2>Total Available Units: {{ total_units }}</h2>
+        </div>
+
+        <a href="/" class="back-link">← Back to Home</a>
+
+    </section>
+
+    <footer>
+        <p>© 2026 LifeFlow Blood Bank Management System</p>
+        <p>Every Drop Matters ❤️</p>
+    </footer>
+
+</body>
+</html>
